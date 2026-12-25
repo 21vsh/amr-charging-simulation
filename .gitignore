@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+graphify-out/cache/
+
+# local only
+graphify-out/
+.graphifyignore
+_archive/
+.env*
